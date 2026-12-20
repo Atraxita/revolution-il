@@ -75,6 +75,7 @@ h1 { font-size: clamp(44px, 12vw, 88px); line-height: .95; font-weight: 800; }
 /* the chips under the cover: rank pieces or real items (links or filter buttons) */
 .pieces { display: grid; grid-template-columns: repeat(var(--n, 5), minmax(0, 1fr)); gap: 6px; }
 .pieces.n6 { --n: 3; }
+.pieces.n7 { --n: 4; }
 .pieces > * { background: var(--panel); border: 1px solid var(--line); border-bottom: 2px solid var(--c, var(--acc)); border-radius: 12px; padding: 10px 2px 8px; text-align: center; display: grid; gap: 3px; justify-items: center; align-content: start; min-width: 0; text-decoration: none; color: var(--fg); }
 a.pz:hover, a.pz:focus-visible, button.pz:hover { border-color: var(--line2); background: var(--panel2); outline: none; }
 button.pz[aria-pressed="true"] { background: color-mix(in srgb, var(--c) 14%, var(--panel)); border-color: color-mix(in srgb, var(--c) 55%, transparent); }
@@ -412,6 +413,7 @@ footer.site nav a:hover { color: var(--fg); }
   .pieces img.g { height: 48px; max-width: 120px; }
   .pieces b { font-size: 15.5px; }
   .pieces.n6 { --n: 6; }
+  .pieces.n7 { --n: 7; }
   .stairs { height: 310px; }
   .st { height: calc(126px + var(--h) * 32px); padding-top: 12px; }
   .st em { display: block; }
