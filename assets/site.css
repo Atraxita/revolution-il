@@ -451,3 +451,128 @@ footer.site nav a:hover { color: var(--fg); }
   .kick { font-size: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+/* ==== additions of 23.12.2026 (tools/way_guide/site_add.css) ==== */
+/* the ranks: one ordered ramp from grey to gold, the same in every place a rank appears */
+:root { --r0: #9AA3B5; --r1: #34CF7C; --r2: #3F92FF; --r3: #A070FF; --r4: #EE3F49; --r5: #FFB42A; }
+/* the stairs: each piece stands on its own step */
+.stairs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: end; gap: 5px; height: auto; margin: 6px 0 8px; }
+.st { height: auto; min-width: 0; padding: 0; border: 0; border-radius: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 0; }
+.st > img { display: block; width: min(100%, 92px); height: auto; margin-bottom: -5px; position: relative; z-index: 1; filter: drop-shadow(0 5px 5px rgba(0,0,0,.45)); }
+.st .bl { width: 100%; height: calc(62px + var(--h) * 17px); padding-top: 10px; display: flex; flex-direction: column; align-items: center; gap: 1px; border: 1px solid var(--line); border-bottom: 0; border-top: 3px solid var(--c); border-radius: 8px 8px 0 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c) 34%, #1B1B21) 0%, color-mix(in srgb, var(--c) 9%, #141418) 72%, #121216 100%); }
+.st b { font-size: 14px; line-height: 1.25; } .st small { font: 700 17px/1.1 var(--lat); letter-spacing: 0; color: var(--c); } .st em { padding: 0 6px 12px; color: var(--soft); } .st em i { display: block; font-style: normal; font-weight: 400; color: var(--mu); }
+.pt { width: 58px; height: 62px; flex: none; display: grid; place-items: center; border-radius: 12px; background: radial-gradient(90% 80% at 50% 78%, color-mix(in srgb, var(--c) 30%, transparent), transparent 75%), var(--panel2); border: 1px solid color-mix(in srgb, var(--c) 38%, transparent); }
+.pt img { height: 50px; width: auto; max-width: 46px; object-fit: contain; filter: drop-shadow(0 3px 4px rgba(0,0,0,.5)); }
+.rk-h small { color: var(--c); }
+@media (min-width: 760px) {
+  .stairs-cap { display: none; } .stairs { gap: 8px; margin-bottom: 22px; } .st .bl { height: calc(124px + var(--h) * 26px); padding-top: 14px; } .st b { font-size: 18px; } .st small { font-size: 20px; }
+}
+/* white words on red and red words on a dark tile: dark enough and light enough to read */
+.btn { background: #D2383F; }
+body.p-way .tab-row .k, body.p-way .kick, body.p-news .kick, body.p-weapons .kick, body.p-home .kick { color: #F0686D; }
+#join .tag b { color: #6EA3FF !important; }
+/* phones: the chapter buttons stand in full rows instead of a strip that is cut at the edge, and everything one presses is 44 px high */
+@media (max-width: 759.98px) {
+  header.site .brand { min-height: 44px; }
+  header.site nav a { padding: 9px 9px 11px; }
+  .toc { position: static; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); overflow: visible; gap: 8px; margin: 14px 0 0; padding: 0; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; -webkit-mask-image: none; mask-image: none; }
+  .toc a { grid-column: span 2; display: grid; place-items: center; min-height: 44px; padding: 6px; border-radius: 12px; font-size: 15px; line-height: 1.25; letter-spacing: -.01em; text-align: center; white-space: normal; }
+  .toc a:nth-last-child(2):nth-child(3n+1), .toc a:nth-last-child(1):nth-child(3n+2), .toc a:nth-last-child(1):nth-child(3n+1), .toc a:nth-last-child(2):nth-child(3n), .toc a:nth-last-child(3):nth-child(3n+2), .toc a:nth-last-child(4):nth-child(3n+1) { grid-column: span 3; }   /* rows of three, and rows of two at the end when three do not divide: never one alone */
+  .toc a[aria-current="true"] { background: var(--panel); border-color: var(--line2); color: var(--fg); }
+  footer.site .dc { display: inline-flex; align-items: center; min-height: 44px; }
+  footer.site nav { gap: 0 6px; margin-inline: -8px; } footer.site nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 8px; }
+}
+/* six things in two even rows of three, also on a phone: the small pictures of the inventory stay sharp */
+@media (max-width: 639.98px) { body.p-way #keys .items { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 10px; } }
+@media (min-width: 640px) and (max-width: 979.98px) { body.p-way #keys .items { grid-template-columns: repeat(6, minmax(0, 1fr)); } .night.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* between a phone and a desktop: the name and the seven pages in one row without touching */
+@media (min-width: 760px) and (max-width: 959.98px) { header.site .in { gap: 10px; } header.site .brand span { font-size: 15px; letter-spacing: .12em; } header.site nav a { padding-inline: 6px; font-size: 14px; } }
+/* the picture of a job: always whole inside its box (a height in % of a box without a fixed height is not a height, so tall vehicles were cut on wider screens) */
+@media (min-width: 640px) { .job .ph > img { position: absolute; inset: 0; margin: auto; width: auto; height: 78%; max-width: 84%; max-height: none; } .job .ph > img.it { height: 60%; max-width: 70%; } }
+.fb[aria-pressed="true"] { background: #D2383F; border-color: #D2383F; }
+@media (max-width: 759.98px) { .fb { min-height: 44px; } }
+@media (min-width: 640px) and (max-width: 979.98px) { .keys:has(> :nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* a line with a button's name in it stays one line of text (it was split into columns) */
+.tr .cop { display: block; position: relative; padding-inline-start: 18px; } .tr .cop::before { position: absolute; inset-inline-start: 2px; top: .5em; margin: 0; }
+/* words over a photo */
+.cover-tx .kick { text-shadow: 0 0 3px #000, 0 1px 10px rgba(0,0,0,.95), 0 0 22px rgba(0,0,0,.7); }
+/* the seven kinds of guns: four and three, both rows full. The filter: two and two */
+@media (max-width: 759.98px) { .pieces.n7 { grid-template-columns: repeat(12, minmax(0, 1fr)); } .pieces.n7 > * { grid-column: span 3; } .pieces.n7 > :nth-child(n+5) { grid-column: span 4; } .fbar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } }
+/* the picture at the top on a tablet: the words keep a margin above and below, and the person in it stands clear of them */
+@media (min-width: 760px) and (max-width: 979.98px) { .cover h1 { font-size: 60px; } .cover-tx { padding: 30px 32px; } .p-home .cover { aspect-ratio: 16 / 9; } .p-home .cover > img { width: 72%; object-position: 100% 30%; } }
+/* an item's picture is never drawn larger than it is in the game */
+body.p-way #keys .items img { max-width: 100px; }
+/* ==== second round, 23.12.2026: the review of all seven pages ==== */
+/* words: no lonely last word, a menu path is never split, a key inside a sentence is a small key */
+p, li, dd, small, figcaption { text-wrap: pretty; } .sh p, .cover-tx p { text-wrap: balance; }
+.nb { white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+p > .key, li > .key, .nb > .key, .cop > .key, .cop .key, small > .key { font-size: 13px; padding: 3px 6px 2px; min-width: 22px; vertical-align: 1px; }
+p code, li code { font: 700 15px/1.4 var(--heb); direction: ltr; unicode-bidi: isolate; padding: 1px 7px; border-radius: 6px; background: rgba(156,200,255,.12); color: #9CC8FF; }
+.sh p a { color: var(--fg); }
+/* the header on the smallest phones: four and three, never one alone */
+@media (max-width: 379.98px) { header.site nav a { padding-inline: 7px; font-size: 14.5px; } }
+/* the photo at the top fades into the page instead of ending in a line, and nobody's sleeve lies under the title */
+@media (min-width: 760px) { .cover > img { -webkit-mask-image: linear-gradient(to right, #000 62%, transparent 100%); mask-image: linear-gradient(to right, #000 62%, transparent 100%); } .p-police .cover::after { background: linear-gradient(to left, #0C0C0F 0 34%, rgba(12,12,15,.8) 46%, rgba(12,12,15,0) 62%); } .p-home .cover-tx p, .p-way .cover-tx p { max-width: 32ch; } }
+@media (max-width: 759.98px) { .p-home .cover::after { background: linear-gradient(to top, #0C0C0F 0 24%, rgba(12,12,15,.9) 38%, rgba(12,12,15,.62) 50%, rgba(12,12,15,0) 68%); } .p-home .cover > img { height: 82%; object-position: 70% 30%; } .p-home .cover { height: min(76vh, 700px); min-height: 560px; } }
+.cover-tx .join { font-size: 14.5px; color: #D3D3DA; max-width: 40ch; line-height: 1.55; } .cover-tx .join b { color: #fff; }
+@media (min-width: 760px) { .cover-tx .join { font-size: 15px; } }
+/* pictures on dark tiles: a lighter backdrop, and the black things a little brighter, so they are seen */
+.pieces > *, .rule .v, .rank .ic { background: radial-gradient(circle at 50% 40%, #2E323E, #1A1C23 78%); }
+.rule .v { border-radius: 10px; } .rank .ic { background: radial-gradient(circle at 50% 40%, #4A5162, #2A2E39 78%); padding: 3px; }
+.tr > img { padding: 5px; border-radius: 10px; background: radial-gradient(circle at 50% 40%, #3A3F4D, #22252E 78%); }
+button.pz[aria-pressed="true"] { background: color-mix(in srgb, var(--c) 22%, #1B1B21); }
+:is(.slot, .pieces, .v) :is(img[src$="/radio.png"], img[src$="/heavyarmor.png"], img[src$="/body_cam.png"], img[src$="/police_mdt.png"], img[src$="/hacker_kit.png"], img[src$="/pickaxe.png"], img[src$="/bag.png"]) { filter: brightness(1.55) drop-shadow(0 0 1px rgba(255,255,255,.35)); }
+:is(.slot, .pieces, .v, .wslot) :is(img[src*="WEAPON_UZI"], img[src*="WEAPON_M16A3"], img[src*="WEAPON_HK416"], img[src*="WEAPON_IAR"], img[src*="WEAPON_AK47."], img[src*="WEAPON_M4"]) { filter: brightness(1.6) drop-shadow(0 0 1px rgba(255,255,255,.35)); }
+img.dk { width: 100%; height: 100%; object-fit: contain; filter: brightness(2.6); }
+.pieces img.g { width: calc(100% - 14px); }
+body.p-night .items .slot img, body.p-police #armory .items .slot img { max-width: 100px; max-height: 100px; }
+/* the guide cards: the button looks like a button, stands at the bottom in every card, and no light line under the photo */
+.gcard .tx { display: flex; flex-direction: column; } .gcard .tx .go { margin-top: auto; padding-top: 8px; color: var(--c, var(--red)); font-size: 15px; }
+.gcard .ph::after { inset: 0 0 -1px; } .gcard .ph > img { height: calc(100% + 1px); }
+@media (max-width: 639.98px) { .gcard .ph { aspect-ratio: 16 / 9; } }
+@media (min-width: 760px) and (max-width: 979.98px) { .guides { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* keys: one in a row on a phone, so no word is squeezed */
+@media (max-width: 639.98px) { .keys { grid-template-columns: minmax(0, 1fr); } .keys > div { grid-template-columns: 58px minmax(0, 1fr); padding: 9px 12px; } .keys > :last-child:nth-child(odd) { grid-column: auto; } }
+@media (min-width: 640px) and (max-width: 979.98px) { .keys:has(> :nth-child(12):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* photos on a phone: the words stand under the picture, not on it */
+@media (max-width: 639.98px) {
+  .photo:has(figcaption) { aspect-ratio: auto; background: var(--panel); } .photo:has(figcaption) img { height: auto; aspect-ratio: 16 / 9; } .photo:has(figcaption)::after { display: none; } .photo:has(figcaption) figcaption { position: static; padding: 11px 14px 13px; font-size: 17px; }
+  .duo { grid-template-columns: minmax(0, 1fr); } .duo .photo { height: auto; aspect-ratio: 16 / 10; }
+  #join .ranks14 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .ranks14 .tag { justify-content: flex-start; }
+  .nw .slot { width: 58px; }
+}
+@media (min-width: 760px) { #join .ranks14 { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); } .ranks14 .tag { justify-content: center; padding-inline: 4px; } }
+/* the arrow keys: one column of keys, one line where the words begin */
+.arrows > div { grid-template-columns: 96px minmax(0, 1fr); } .arrows .key { display: block; }
+/* a rule: the words of all cards start at the same height */
+@media (min-width: 980px) { .rule > div { align-self: start; } .rules.nov .rule { grid-template-rows: auto 1fr; } .rules.nov .rule .v { display: none; } }
+@media (max-width: 979.98px) { .rules.nov .rule { grid-template-columns: 34px minmax(0, 1fr); } .rules.nov .rule .v { display: none; } }
+@media (min-width: 640px) and (max-width: 979.98px) { .perks { grid-template-columns: minmax(0, 1fr); } .rules.nov { grid-template-columns: minmax(0, 1fr); } }
+@media (min-width: 640px) { .nstep .nbody { align-self: stretch; } }
+@media (min-width: 980px) { .night.n5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 640px) and (max-width: 979.98px) { .night.n5 > :last-child { grid-column: 1 / -1; } }
+/* anchors stop under the header */
+.job, .quest, .nw, .rank, .wcard { scroll-margin-top: calc(var(--hh) + 12px); }
+/* the job cards: the place is written under the name in every width, never on the picture */
+.job .ph .where { display: none; } .job .tx > p.area { display: block; }
+@media (min-width: 980px) and (max-width: 1199.98px) { .jobs[style*="--jc:5"] { grid-template-columns: repeat(6, minmax(0, 1fr)); } .jobs[style*="--jc:5"] > * { grid-column: span 2; } .jobs[style*="--jc:5"] > :nth-last-child(-n+4):nth-child(n+7) { grid-column: span 3; } }   /* ten jobs: 3 + 3 + 2 + 2, never one alone */
+/* the window of the job centre */
+.board { margin-bottom: 16px; } .board img { display: block; width: 100%; border-radius: 14px; border: 1px solid var(--line2); } .board figcaption { margin-top: 10px; font-size: 15px; color: var(--mu); }
+@media (max-width: 760px) { .board img { max-width: 440px; margin-inline: auto; } }
+/* the first call: the quest and the tablet side by side */
+.crime2 { display: grid; gap: 12px; } @media (min-width: 980px) { .crime2 { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } .note.tall { grid-template-columns: minmax(0, 1fr); align-content: center; justify-items: start; gap: 14px; padding: 20px; } .note.tall .slot { width: 110px; } }
+.note.tall .flow { grid-column: 1 / -1; margin-top: 4px; }
+/* the weapons book */
+.p-weapons .toc { margin-top: 14px; } .wmore { margin-top: 16px; text-align: center; } .wmore .btn { min-height: 46px; padding-inline: 26px; }
+.wslot img { max-width: 84%; } .spec > div { gap: 6px; padding-inline: 8px; align-items: flex-start; } .spec img { margin-top: 2px; } .spec.cold { grid-template-columns: minmax(0, 1fr); } .parts { margin-top: 4px; }
+.wname { align-items: flex-start; } .wname h4 { text-wrap: balance; } .wchip { margin-top: 1px; }
+/* long guns in the small tiles of the news lie across the tile */
+.nw .slot img.g, .nw .slot img[src*="WEAPON_"] { width: 92%; height: 92%; }
+.nw p .key { font-size: 13px; }
+/* the last card of three in two columns takes the row */
+@media (min-width: 640px) and (max-width: 979.98px) { .items[style*="--ict:2"] > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* police: what the city sends. The name is the title, the words under it are plain */
+.p-police .tr .crime { font-size: 17px; font-weight: 800; color: var(--fg); line-height: 1.3; } .p-police .tr .cop { display: block; font-size: 15px; font-weight: 400; color: var(--mu); line-height: 1.55; padding: 0; margin-top: 2px; } .p-police .tr .cop::before { display: none; } .p-police .tr .cop b { color: var(--fg); }
+.icons .ic, .icons img.ic, .icons > img, .chain img { background: radial-gradient(circle at 50% 40%, #434958, #272A34 78%); }
+@media print { header.site { position: static; } }
