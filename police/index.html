@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>משטרה - Revolution IL</title>
-<meta name="description" content="מדריך המשטרה: הגיוס, המשמרת, הנשקייה, ניידת, קריאות ומצלמת גוף, ומה מגיע בעדכון הקרוב.">
+<meta name="description" content="מדריך המשטרה: הגיוס, המשמרת, הנשקייה, ניידת, קריאות, מצלמת גוף ומצלמות אבטחה.">
 <meta property="og:url" content="https://atraxita.github.io/revolution-il/police/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Revolution IL">
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="משטרה - Revolution IL">
-<meta property="og:description" content="מדריך המשטרה: הגיוס, המשמרת, הנשקייה, ניידת, קריאות ומצלמת גוף, ומה מגיע בעדכון הקרוב.">
+<meta property="og:description" content="מדריך המשטרה: הגיוס, המשמרת, הנשקייה, ניידת, קריאות, מצלמת גוף ומצלמות אבטחה.">
 <meta property="og:image" content="https://atraxita.github.io/revolution-il/img/og/police.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,107 +31,112 @@
 <img src="../img/photos/bg34.jpg" alt="שוטר ליד ניידת" fetchpriority="high">
 <div class="cover-tx"><div class="kick">POLICE</div><h1>משטרה</h1><p>מהגיוס בתחנה ועד הקריאה הראשונה: משמרת, נשקייה, ניידת, מוקד ומצלמת גוף.</p></div>
 </div>
-<ol class="pieces" aria-label="הציוד"><li style="--c:var(--blue)"><img src="../img/items/policebadge.png" alt=""><b>תעודת שוטר</b></li><li style="--c:var(--blue)"><img src="../img/items/police_mdt.png" alt=""><b>מסוף משטרתי</b></li><li style="--c:var(--blue)"><img src="../img/items/radio.png" alt=""><b>רדיו</b></li><li style="--c:var(--blue)"><img src="../img/items/heavyarmor.png" alt=""><b>אפוד מגן</b></li><li style="--c:var(--blue)"><img src="../img/items/body_cam.png" alt=""><b>מצלמת גוף</b></li></ol>
+
 </div>
-<nav class="toc" aria-label="פרקים"><a href="#rules">בקצרה</a><a href="#join">הגיוס</a><a href="#shift">המשמרת</a><a href="#armory">הנשקייה</a><a href="#car">ניידת</a><a href="#calls">קריאות</a><a href="#bodycam">מצלמת גוף</a><a href="#next">בעדכון הקרוב</a></nav>
+<nav class="toc" aria-label="פרקים"><a href="#rules">בקצרה</a><a href="#join">הגיוס</a><a href="#shift">המשמרת</a><a href="#armory">הנשקייה</a><a href="#car">הניידת</a><a href="#calls">קריאות</a><a href="#bodycam">מצלמת גוף</a><a href="#station">מצלמות ופעמון</a></nav>
 <section class="s" id="rules">
 <div class="sh"><div class="kick">00 / IN SHORT</div><h2>המשטרה, בחמישה משפטים</h2></div>
 <div class="rules">
 <div class="rule"><span class="n">1</span><div><b>מפקד מגייס</b><p>מפקד בתחנה מגייס אתכם. בלי עבודה במשטרה, התפריטים לא מופיעים.</p></div><span class="v"><img src="../img/items/policebadge.png" alt=""></span></div>
-<div class="rule"><span class="n">2</span><div><b>משמרת רק בתחנה</b><p>נכנסים ויוצאים בעמדת המשמרת, בקבלה.</p></div><span class="v"><img src="../img/items/police_badge.png" alt=""></span></div>
+<div class="rule"><span class="n">2</span><div><b>משמרת רק בתחנה</b><p>נכנסים ויוצאים בנקודת המשמרת, בקבלה.</p></div><span class="v"><img src="../img/items/i_police_il.webp" alt=""></span></div>
 <div class="rule"><span class="n">3</span><div><b>ציוד מהנשקייה</b><p>אצל שוטר הנשקייה, רק במשמרת.</p></div><span class="v"><img src="../img/items/heavyarmor.png" alt=""></span></div>
-<div class="rule"><span class="n">4</span><div><b>F1 > משטרה</b><p>כל הפעולות של השוטר. F10 פותח את המסוף.</p></div><span class="v"><img src="../img/items/police_mdt.png" alt=""></span></div>
+<div class="rule"><span class="n">4</span><div><b>F1 > עבודה</b><p>כל הפעולות של השוטר. <span class="key">F10</span> פותח את המסוף המשטרתי.</p></div><span class="v"><img src="../img/items/police_mdt.png" alt=""></span></div>
 <div class="rule"><span class="n">5</span><div><b>קריאות בצד ימין</b><p>כרטיס קבוע בצד ימין של המסך, קריאה אחת בכל פעם.</p></div><span class="v"><img src="../img/items/radio.png" alt=""></span></div>
 </div>
 </section>
 <section class="s" id="join">
-<div class="sh"><div class="kick">01 / JOINING</div><h2>הגיוס</h2><p>למשטרה לא נכנסים לבד. מפקד בתחנה מגייס אתכם, ומשם מתחילים כרס"ל.</p></div>
+<div class="sh"><div class="kick">01 / JOINING</div><h2>הגיוס</h2><p>אי אפשר להצטרף מהתפריט. רק מפקד בתחנה מגייס, ובדרך כלל מתחילים כרס"ל.</p></div>
 
-<article class="quest"><div class="qh"><div class="slot"><img src="../img/items/policebadge.png" alt="" loading="lazy"></div><div><div class="qn">משימה 1</div><h3>להתקבל למשטרה</h3><p>בתחנת משטרה בת ים או בתחנת רמת אביב</p></div></div><div class="qb">
-<ol class="do"><li>מפקד בתחנה מגייס אתכם למשטרה.</li><li>במסך הכניסה לעיר בוחרים <span class="ui">תחנת משטרה בת ים</span> או <span class="ui">תחנת משטרה רמת אביב</span>.</li><li>תג: העין (Alt) על שוטר הנשקייה > <span class="ui">הנפקת תג משטרה</span>. לתמונה על התג: <span class="ui">צילום תמונה לתעודה</span>.</li></ol></div></article>
+<article class="quest"><div class="qh"><div class="slot"><img src="../img/items/policebadge.png" alt="" loading="lazy"></div><div><h3>להתקבל למשטרה</h3><p>בתחנת משטרה בת ים או בתחנת רמת אביב</p></div></div><div class="qb">
+<ol class="do"><li>באים לתחנת בת ים ומצלצלים בפעמון: העין <span class="key">ALT</span> על הפקידה בקבלה <span class="nb">> <span class="ui">צלצל בפעמון</span></span>.</li><li>לשוטר שיוצא אליכם אומרים שרוצים להתגייס. מפקד מגייס אתכם במקום.</li><li>תג: העין <span class="key">ALT</span> על שוטר הנשקייה <span class="nb">> <span class="ui">הנפקת תג משטרה</span></span>. לתמונה על התג: <span class="ui">צילום תמונה לתעודה</span>.</li><li>בכניסה הבאה לשרת אפשר להתחיל ישר בתחנה: <span class="ui">תחנת משטרה בת ים</span> או <span class="ui">תחנת רמת אביב</span>.</li></ol></div></article>
 <h3 class="sub">הדרגות</h3>
-<div class="tags"><span class="tag"><b style="color:var(--acc)">0</b>רס"ל</span><span class="tag"><b style="color:var(--acc)">1</b>רס"ר</span><span class="tag"><b style="color:var(--acc)">2</b>רס"מ</span><span class="tag"><b style="color:var(--acc)">3</b>רס"ב</span><span class="tag"><b style="color:var(--acc)">4</b>רנ"ג</span><span class="tag"><b style="color:var(--acc)">5</b>מפקח משנה</span><span class="tag"><b style="color:var(--acc)">6</b>מפקח</span><span class="tag"><b style="color:var(--acc)">7</b>פקד</span><span class="tag"><b style="color:var(--acc)">8</b>רפ"ק</span><span class="tag"><b style="color:var(--acc)">9</b>סנ"צ</span><span class="tag"><b style="color:var(--acc)">10</b>נצ"מ</span><span class="tag"><b style="color:var(--acc)">11</b>תנ"צ</span><span class="tag"><b style="color:var(--acc)">12</b>ניצב</span><span class="tag"><b style="color:var(--acc)">13</b>רב ניצב</span></div>
-<p class="small" style="margin-top:8px">מפקד (פקד ומעלה) מגייס ומעלה בדרגות.</p>
+<div class="tags ranks14"><span class="tag"><b style="color:var(--acc)">0</b>רס"ל</span><span class="tag"><b style="color:var(--acc)">1</b>רס"ר</span><span class="tag"><b style="color:var(--acc)">2</b>רס"מ</span><span class="tag"><b style="color:var(--acc)">3</b>רס"ב</span><span class="tag"><b style="color:var(--acc)">4</b>רנ"ג</span><span class="tag"><b style="color:var(--acc)">5</b>מפקח משנה</span><span class="tag"><b style="color:var(--acc)">6</b>מפקח</span><span class="tag"><b style="color:var(--acc)">7</b>פקד</span><span class="tag"><b style="color:var(--acc)">8</b>רפ"ק</span><span class="tag"><b style="color:var(--acc)">9</b>סנ"צ</span><span class="tag"><b style="color:var(--acc)">10</b>נצ"מ</span><span class="tag"><b style="color:var(--acc)">11</b>תנ"צ</span><span class="tag"><b style="color:var(--acc)">12</b>ניצב</span><span class="tag"><b style="color:var(--acc)">13</b>רב ניצב</span></div>
+<p class="small" style="margin-top:8px">רפ"ק ומעלה מגייס, פקד ומעלה מקדם בדרגות. בזמן הגיוס עומדים ליד המפקד.</p>
 </section>
 <section class="s" id="shift">
 <div class="sh"><div class="kick">02 / THE SHIFT</div><h2>המשמרת</h2></div>
 
-<div class="duo"><figure class="photo"><img src="../img/photos/bg36.jpg" alt="שוטר עומד ליד התחנה" loading="lazy"></figure><figure class="photo"><img src="../img/photos/bg35.jpg" alt="שוטר יורה ליד אופנוע משטרה" loading="lazy"></figure></div>
+<div class="duo"><figure class="photo"><img src="../img/photos/bg36.jpg" alt="שוטר עומד ליד התחנה" loading="lazy"></figure><figure class="photo" style="--pos:28% 40%"><img src="../img/photos/bg35.jpg" alt="שוטר יורה ליד אופנוע משטרה" loading="lazy"></figure></div>
 <ol class="do">
-<li>בבת ים: העין (Alt) על השוטרת בקבלה > <span class="ui">כניסה למשמרת - נקודת משמרת</span>.</li>
+<li>בבת ים: העין <span class="key">ALT</span> על הפקידה בקבלה <span class="nb">> <span class="ui">כניסה למשמרת - נקודת משמרת</span></span>.</li>
 <li>גם בתחנת רמת אביב יש נקודת משמרת.</li>
-<li>מופיעה הודעה: <span class="ui">נכנסת למשמרת</span>.</li>
+<li>מופיעה ההודעה "נכנסת למשמרת".</li>
 <li>בתחנת בת ים יש חדר הלבשה לשוטרים: <span class="key">E</span> כשמופיעה ההודעה.</li>
 <li>יציאה: באותה נקודה, <span class="ui">יציאה ממשמרת - נקודת משמרת</span>.</li>
 </ol>
 <div class="note blue" style="margin-top:12px"><div class="slot"><img src="../img/items/police_mdt.png" alt="" loading="lazy"></div><p><b>מחוץ למשמרת</b> הנשקייה, חנות הניידות והמסוף לא נפתחים, ואין כרטיסי קריאות.</p></div>
 </section>
 <section class="s" id="armory">
-<div class="sh"><div class="kick">03 / THE ARMORY</div><h2>הנשקייה</h2><p>העין (Alt) על שוטר הנשקייה > <span class="ui">נשקייה וציוד</span>. יש נשקייה בבת ים וברמת אביב.</p></div>
+<div class="sh"><div class="kick">03 / THE ARMORY</div><h2>הנשקייה</h2><p>העין <span class="key">ALT</span> על שוטר הנשקייה <span class="nb">> <span class="ui">נשקייה</span></span>. יש נשקייה בבת ים וברמת אביב.</p></div>
 
-<h3 class="sub" style="margin-top:0">הציוד של שוטר חדש</h3>
-<div class="items" style="--ic:5;--ict:5"><article class="item"><div class="slot"><img src="../img/items/police_mdt.png" alt="" loading="lazy"></div><h4>מסוף משטרתי</h4><p>F10 פותח את המסוף. בלי המסוף בתיק הוא לא נפתח.</p></article><article class="item"><div class="slot"><img src="../img/items/radio.png" alt="" loading="lazy"></div><h4>רדיו</h4><p>קשר עם כל הכוחות.</p></article><article class="item"><div class="slot"><img src="../img/items/gps.png" alt="" loading="lazy"></div><h4>GPS</h4><p>בלי GPS לחצן המצוקה לא נשלח.</p></article><article class="item"><div class="slot"><img src="../img/items/handcuffs.png" alt="" loading="lazy"></div><h4>אזיקים</h4><p>לאזיקת חשוד.</p></article><article class="item"><div class="slot"><img src="../img/guns/WEAPON_STUNGUN.png" alt="" loading="lazy"></div><h4>טייזר</h4><p>לא קטלני.</p></article><article class="item"><div class="slot"><img src="../img/guns/WEAPON_PDT19.png" alt="" loading="lazy"></div><h4>אקדח משטרתי TITAN 19</h4><p>אקדח השירות היום.</p></article><article class="item"><div class="slot"><img src="../img/items/mag-9.png" alt="" loading="lazy"></div><h4>מחסנית 9 מ&quot;מ</h4><p>נטענת עם כדורי 9 מ"מ.</p></article><article class="item"><div class="slot"><img src="../img/items/body_cam.png" alt="" loading="lazy"></div><h4>מצלמת גוף משטרתית</h4><p>משתמשים בה מהתיק במשמרת.</p></article><article class="item"><div class="slot"><img src="../img/items/fines_tablet.png" alt="" loading="lazy"></div><h4>טאבלט דוחות</h4><p>רישום דוחות.</p></article><article class="item"><div class="slot"><img src="../img/items/id_scanner.png" alt="" loading="lazy"></div><h4>סורק תעודות</h4><p>בדיקת תעודה של אדם קרוב.</p></article></div>
-<ul class="ticks" style="margin-top:12px"><li>מהר יותר: <span class="ui">ערכות מוכנות</span> נותנת כמה פריטים בבת אחת, אם הפיקוד הכין ערכה.</li><li>החזרה: באותו מסך, <span class="ui">החזרת ציוד</span>.</li></ul>
+<article class="quest" id="counter"><div class="qh"><div class="slot"><img src="../img/items/heavyarmor.png" alt="" loading="lazy"></div><div><h3>ערכה קבועה לכל דרגה</h3><p>היא מחכה לכם על הדלפק</p></div></div><div class="qb">
+<ol class="do"><li><span class="ui">תן לי את הערכה</span>: כל הציוד של הדרגה, בבת אחת. את מה שכבר עליכם לא מקבלים שוב.</li><li><span class="ui">אני צריך משהו נוסף</span>: פריט אחד מהמדף.</li><li><span class="ui">אני מחזיר ציוד</span>: מחזירים את מה שכבר לא צריך.</li></ol></div></article>
+<h3 class="sub">הערכה של שוטר חדש</h3>
+<div class="items" style="--ic:6;--ict:3"><article class="item"><div class="slot"><img src="../img/guns/WEAPON_FN502.png" alt="" loading="lazy"></div><h4>אקדח FN 502</h4><p>אקדח השירות.</p></article><article class="item"><div class="slot"><img src="../img/items/mag-9.png" alt="" loading="lazy"></div><h4>מחסנית 9 מ&quot;מ</h4><p>שתי מחסניות ריקות וכדורים. משתמשים במחסנית מהתיק כדי למלא אותה, ואז <span class="key">R</span>.</p></article><article class="item"><div class="slot"><img src="../img/items/heavyarmor.png" alt="" loading="lazy"></div><h4>אפוד מגן כבד</h4><p>משתמשים בו מהתיק ולובשים.</p></article><article class="item"><div class="slot"><img src="../img/guns/WEAPON_STUNGUN.png" alt="" loading="lazy"></div><h4>טייזר</h4><p>לא קטלני.</p></article><article class="item"><div class="slot"><img src="../img/guns/WEAPON_NIGHTSTICK.png" alt="" loading="lazy"></div><h4>אלה</h4><p>לקרב מגע.</p></article><article class="item"><div class="slot"><img src="../img/items/handcuffs.png" alt="" loading="lazy"></div><h4>אזיקים</h4><p>לאזיקת חשוד.</p></article><article class="item"><div class="slot"><img src="../img/items/police_mdt.png" alt="" loading="lazy"></div><h4>מסוף משטרתי</h4><p>נפתח <span class="nb">ב-<span class="key">F10</span>.</span> ברגל הוא צריך להיות בתיק. במושב הקדמי של ניידת הוא נפתח גם בלי זה.</p></article><article class="item"><div class="slot"><img src="../img/items/radio.png" alt="" loading="lazy"></div><h4>רדיו</h4><p>קשר עם כל הכוחות.</p></article><article class="item"><div class="slot"><img src="../img/items/gps.png" alt="" loading="lazy"></div><h4>GPS</h4><p>בלי GPS בתיק קריאת המצוקה לא נשלחת.</p></article><article class="item"><div class="slot"><img src="../img/items/fines_tablet.png" alt="" loading="lazy"></div><h4>טאבלט דוחות</h4><p>רישום דוחות.</p></article><article class="item"><div class="slot"><img src="../img/items/body_cam.png" alt="" loading="lazy"></div><h4>מצלמת גוף משטרתית</h4><p>עולה על החזה לבד במשמרת.</p></article><article class="item"><div class="slot"><img src="../img/items/ifak.png" alt="" loading="lazy"></div><h4>ערכת עזרה ראשונה אישית</h4><p>עזרה ראשונה בשטח. בערכה יש גם מזרק אדרנלין.</p></article></div>
+<p class="small" style="margin-top:10px">בתחנת בת ים מקבלים גם שתי ערכות GSR, לבדיקה אם מישהו ירה.</p>
+<h3 class="sub">מה מתחלף בכל דרגה</h3>
+<div class="idx"><div class="row kit"><h4>רס"ל<small>דרגה 0</small></h4><div class="icons" style="margin-bottom:8px"><img class="ic g" src="../img/guns/WEAPON_FN502.png" alt="אקדח FN 502" loading="lazy"></div><div class="wl"><span class="w p">הערכה שלמעלה</span></div></div><div class="row kit"><h4>רס"ר<small>דרגה 1</small></h4><div class="icons" style="margin-bottom:8px"><span class="ic"><img class="dk" src="../img/items/zipties.png" alt="אזיקונים" loading="lazy"></span></div><div class="wl"><span class="w p">ועוד אזיקונים</span></div></div><div class="row kit"><h4>רס"מ<small>דרגה 2</small></h4><div class="icons" style="margin-bottom:8px"><img class="ic g" src="../img/guns/WEAPON_M16A3.png" alt="רובה M16A3" loading="lazy"></div><div class="wl"><span class="w p">ועוד רובה M16A3</span></div></div><div class="row kit"><h4>רס"ב<small>דרגה 3</small></h4><div class="icons" style="margin-bottom:8px"><img class="ic g" src="../img/guns/WEAPON_PL14.png" alt="אקדח PL-14" loading="lazy"><img class="ic g" src="../img/guns/WEAPON_M4.png" alt="רובה M4A1" loading="lazy"></div><div class="wl"><span class="w p">אקדח PL-14</span><span class="w p">רובה M4A1</span></div></div><div class="row kit"><h4>רנ"ג<small>דרגה 4</small></h4><div class="icons" style="margin-bottom:8px"><img class="ic g" src="../img/guns/WEAPON_PL14.png" alt="אקדח PL-14" loading="lazy"><img class="ic g" src="../img/guns/WEAPON_IAR.png" alt="רובה HK416" loading="lazy"></div><div class="wl"><span class="w p">אקדח PL-14</span><span class="w p">רובה HK416</span><span class="w p">משקפת</span></div></div><div class="row kit"><h4>מפקח משנה<small>דרגה 5 ומעלה</small></h4><div class="icons" style="margin-bottom:8px"><img class="ic g" src="../img/guns/WEAPON_PL14.png" alt="אקדח PL-14" loading="lazy"><img class="ic g" src="../img/guns/WEAPON_IAR.png" alt="רובה HK416" loading="lazy"></div><div class="wl"><span class="w p">אקדח PL-14</span><span class="w p">רובה HK416</span><span class="w p">משקפת ומגפון</span></div></div></div>
 </section>
 <section class="s" id="car">
-<div class="sh"><div class="kick">04 / THE CAR</div><h2>ניידת</h2></div>
+<div class="sh"><div class="kick">04 / THE CAR</div><h2>הניידת</h2></div>
 
-<figure class="photo" style="--pos:50% 60%"><img src="../img/photos/ch3.jpg" alt="" loading="lazy"><figcaption>החניון של התחנה<small>הניידת מחכה בחניון. כל דרגה פותחת עוד ניידות בחנות.</small></figcaption></figure>
+<figure class="photo" style="--pos:50% 60%"><img src="../img/photos/ch3.jpg" alt="" loading="lazy"><figcaption>החניון של התחנה<small>כאן לוקחים ניידת, ולכאן מחזירים אותה.</small></figcaption></figure>
 <ol class="do">
-<li>חנות: העין (Alt) על השוטר בחניון תחנת בת ים > <span class="ui">פתח חנות</span>.</li>
-<li>הוצאה: בנקודת החניון, <span class="key">E</span> כשכתוב <span class="ui">פתח חניון</span>. ברמת אביב: <span class="ui">רמת אביב - חניה</span>.</li>
-<li>החזרה: נכנסים עם הרכב לאותה נקודה, <span class="key">E</span> כשכתוב <span class="ui">הכנס רכב לחניון</span>.</li>
-<li>כלי פריצה משטרתי: ליד רכב נעול, שימוש בכלי, והרכב נפתח.</li>
+<li>לוקחים ניידת בחנות: העין <span class="key">ALT</span> על השוטר בחניון תחנת בת ים <span class="nb">> <span class="ui">פתח חנות</span></span>.</li>
+<li>מעכשיו היא מחכה לכם בחניון: <span class="key">E</span> כשכתוב <span class="ui">פתח חניון</span>. ברמת אביב כתוב <span class="ui">רמת אביב - חניה</span>.</li>
+<li>בסוף המשמרת מחזירים אותה: נוסעים לאותה נקודה, <span class="key">E</span> כשכתוב <span class="ui">הכנס רכב לחניון</span>.</li>
+<li>רכב נעול: עומדים לידו, <span class="nb"><span class="key">F1</span> <span class="nb">> רכב</span></span> <span class="nb">> <span class="ui">פריצת נעילה</span></span>.</li>
 </ol>
-<div class="icons" style="margin-top:12px"><img class="ic" src="../img/items/pdlockpick.png" alt="כלי פריצה משטרתי" loading="lazy"><img class="ic" src="../img/items/breathalyzer.png" alt="ינשוף" loading="lazy"><img class="ic" src="../img/items/id_scanner.png" alt="סורק תעודות" loading="lazy"></div>
 </section>
 <section class="s" id="calls">
-<div class="sh"><div class="kick">05 / CALLS</div><h2>קריאות ומוקד</h2><p>קריאות מגיעות רק במשמרת, לכרטיס קבוע בצד ימין של המסך. קריאה אחת בכל פעם.</p></div>
+<div class="sh"><div class="kick">05 / CALLS</div><h2>קריאות ומוקד</h2><p>קריאות מגיעות רק במשמרת. עובדים איתן עם ארבעת החצים.</p></div>
 
 <div class="arrows">
 <div><span class="key">חץ למעלה</span><span>יוצאים לקריאה. מסלול במפה.</span></div>
-<div><span class="key">חץ ימינה</span><span>הקריאה הקודמת.</span></div>
-<div><span class="key">חץ שמאלה</span><span>הקריאה הבאה.</span></div>
-<div><span class="key">חץ למטה</span><span>פעמיים: מחיקה לכולם. רפ"ק ומעלה.</span></div>
+<div><span class="key">חץ ימינה</span><span>הקריאה החדשה יותר.</span></div>
+<div><span class="key">חץ שמאלה</span><span>הקריאה הישנה יותר.</span></div>
+<div><span class="key">חץ למטה</span><span>הקריאה יורדת מהמסך שלכם. רפ"ק ומעלה מוחק אותה לכולם.</span></div>
 </div>
 <h3 class="sub">מה העיר שולחת לכם</h3>
 <div class="trace">
-<div class="tr"><img src="../img/items/radio.png" alt=""><div><div class="crime">קריאות מהעיר</div><div class="cop">כשיש שוטר פנוי: גניבת רכב, קטטה, רכב חשוד, תאונה.</div></div></div>
-<div class="tr"><img src="../img/items/breathalyzer.png" alt=""><div><div class="crime">עצירת רכב של העיר</div><div class="cop">נוסעים מאחוריו עם אורות, והוא עוצר בשוליים. הלוחית נבדקת לבד.</div></div></div>
-<div class="tr"><img src="../img/items/id_scanner.png" alt=""><div><div class="crime">שיחה עם דמויות העיר</div><div class="cop">שאלות, בדיקה במוקד, ינשוף, בדיקת סמים וחיפוש. בסוף משחררים או עוצרים.</div></div></div>
+<div class="tr"><img src="../img/items/radio.png" alt=""><div><div class="crime">קריאות מהעיר</div><div class="cop">כשיש שוטר פנוי: גניבת רכב, קטטה, רכב חשוד, תאונה. כשהעיר מלאה הן נעצרות, ומטפלים בשחקנים.</div></div></div>
+<div class="tr"><img src="../img/items/breathalyzer.png" alt=""><div><div class="crime">עצירת רכב של המשחק</div><div class="cop">רכב שאין בו שחקן. נוסעים מאחוריו עם אורות, והוא עוצר בשוליים. הלוחית נבדקת לבד.</div></div></div>
+<div class="tr"><img src="../img/items/id_scanner.png" alt=""><div><div class="crime">שיחה עם דמויות של המשחק</div><div class="cop">שאלות, בדיקה במוקד, ינשוף, בדיקת סמים וחיפוש. ינשוף וערכת בדיקת סמים לוקחים מהמדף, עם <span class="ui">אני צריך משהו נוסף</span>. בסוף משחררים, נותנים דוח או עוצרים.</div></div></div>
 <div class="tr"><img src="../img/items/handcuffs.png" alt=""><div><div class="crime">קריאות תנועה</div><div class="cop">נהג שיכור, מהירות מופרזת, רכב גנוב.</div></div></div>
-<div class="tr"><img src="../img/items/gps.png" alt=""><div><div class="crime">לחצן מצוקה</div><div class="cop">הכפתור <span class="ui">לחצן מצוקה</span> ב-F1, בלחיצה אחת. צריך GPS בתיק.</div></div></div>
-<div class="tr"><img src="../img/items/police_mdt.png" alt=""><div><div class="crime">מסוף MDT</div><div class="cop">F10. חיפוש אנשים, רכבים ודוחות. גם דמויות העיר מופיעות בו.</div></div></div>
 </div>
-<p class="small" style="margin-top:10px">אזרחים מתקשרים אליכם דרך F1 > אישי > <span class="ui">קריאה למשטרה (100)</span>.</p>
+<h3 class="sub">הכלים שלכם</h3>
+<div class="trace">
+<div class="tr"><img src="../img/items/gps.png" alt=""><div><div class="crime">לחצן מצוקה</div><div class="cop">הכפתור <span class="ui">לחצן מצוקה</span> <span class="nb">ב-<span class="key">F1</span>,</span> בלחיצה אחת. צריך GPS בתיק.</div></div></div>
+<div class="tr"><img src="../img/items/police_mdt.png" alt=""><div><div class="crime">מסוף משטרתי</div><div class="cop">נפתח <span class="nb">ב-<span class="key">F10</span>.</span> מחפשים בו אנשים, רכבים ודוחות. גם דמויות של המשחק מופיעות בו.</div></div></div>
+</div>
+<p class="small" style="margin-top:10px">אזרחים מתקשרים אליכם באפליקציית השירותים בטלפון, או ב-<span class="nb"><span class="key">F1</span> <span class="nb">> עזרה</span></span> <span class="nb">> מדריך השרת</span> > אישי <span class="nb">> <span class="ui">קריאה למשטרה (100)</span></span>.</p>
 </section>
 <section class="s" id="bodycam">
 <div class="sh"><div class="kick">06 / BODYCAM</div><h2>מצלמת גוף</h2></div>
 
 <div class="two">
-<div class="card"><div class="rk-h" style="margin-bottom:10px"><div class="slot"><img src="../img/items/body_cam.png" alt="" loading="lazy"></div><div><h3 style="font-size:19px">היום</h3><span class="small">מצלמת גוף משטרתית</span></div></div>
-<ul class="ticks"><li>במשמרת, משתמשים במצלמה מהתיק והיא עולה על החזה.</li><li><span class="key">F9</span> מקליט.</li></ul></div>
-<div class="card soon"><div class="rk-h" style="margin-bottom:10px"><div class="slot"><img src="../img/items/body_cam.png" alt="" loading="lazy"></div><div><h3 style="font-size:19px">בעדכון הקרוב</h3><span class="small">עולה לבד</span></div></div>
-<ul class="ticks"><li>המצלמה עולה לבד כשנכנסים למשמרת.</li></ul></div>
+<div class="card"><div class="rk-h" style="margin-bottom:10px"><div class="slot"><img src="../img/items/body_cam.png" alt="" loading="lazy"></div><div><h3 style="font-size:19px">עולה לבד</h3><span class="small">כשהמצלמה בתיק</span></div></div>
+<ul class="ticks"><li>נכנסים למשמרת, והיא עולה על החזה.</li><li>לקחתם אותה עד עשר דקות אחרי הכניסה? היא עולה גם אז. אחר כך משתמשים בה מהתיק.</li><li>להוריד: משתמשים בה מהתיק.</li></ul></div>
+<div class="card"><div class="rk-h" style="margin-bottom:10px"><div class="slot"><span class="key" style="font-size:16px">F9</span></div><div><h3 style="font-size:19px">מתי היא מקליטה</h3><span class="small">לבד, או במקש</span></div></div>
+<ul class="ticks"><li>לבד: כששולפים נשק, מדליקים אורות, במרדף ובאזיקה.</li><li><span class="key">F9</span> מתחיל הקלטה, ולחיצה נוספת עוצרת.</li></ul></div>
 </div>
 </section>
-<section class="s" id="next">
-<div class="sh"><div class="kick">07 / NEXT UPDATE</div><h2>בעדכון הקרוב</h2></div>
+<section class="s" id="station">
+<div class="sh"><div class="kick">07 / THE STATION</div><h2>מצלמות, פעמון ונשקים</h2></div>
 
 <div class="news cols">
-<div class="nw soon" id="counter"><div class="slot"><img src="../img/items/heavyarmor.png" alt="" loading="lazy"></div><div><b>דלפק האפסנאי</b><p>ערכה קבועה לכל דרגה, עם נשק ואפוד, בלחיצה אחת.</p></div></div>
-<div class="nw soon" id="cameras"><div class="slot"><img src="../img/items/cctv_advanced.png" alt="" loading="lazy"></div><div><b>מצלמות אבטחה</b><p>מצלמות בבנקים, בחנויות ובתחנה. שוטרים במשמרת יוכלו לצפות בהן.</p></div></div>
-<div class="nw soon"><div class="slot"><img src="../img/items/police_badge.png" alt="" loading="lazy"></div><div><b>פעמון בקבלה</b><p>אזרח בתחנת בת ים יוכל לצלצל, והשוטרים במשמרת יקבלו קריאה.</p></div></div>
-<div class="nw soon"><div class="slot"><img src="../img/guns/WEAPON_FN502.png" alt="" loading="lazy"></div><div><b>נשקים חדשים למשטרה</b><p>שבעה נשקים חדשים לפי דרגה. כולם ב<a href="../weapons/index.html">ספר הנשקים</a>.</p></div></div>
+<div class="nw" id="cameras"><div class="slot"><img src="../img/items/cctv_advanced.png" alt="" loading="lazy"></div><div><b>מצלמות אבטחה</b><p>שוטר במשמרת רואה את המצלמות של העיר: <span class="nb"><span class="key">F1</span> <span class="nb">> עבודה</span></span> <span class="nb">> כלים</span> > <span class="ui">מצלמות</span>. מצלמה שנורתה או נפרצה שולחת קריאה.</p></div></div>
+<div class="nw" id="bell"><div class="slot"><img src="../img/items/i_police_il.webp" alt="" loading="lazy"></div><div><b>פעמון בקבלה</b><p>אזרח בתחנת בת ים מצלצל אצל הפקידה, והשוטרים במשמרת מקבלים קריאה.</p></div></div>
+<a class="nw" href="../weapons/index.html"><div class="slot"><img src="../img/guns/WEAPON_TAR21.png" alt="" loading="lazy"></div><div><b>נשקים לפי דרגה</b><p>שבעה נשקים חדשים למשטרה, ולכל אחד כתוב מאיזו דרגה מקבלים אותו.</p></div></a>
 </div>
-<div class="next"><b>הצד השני</b><span>מה הפושעים עושים, ומה החום שלהם אומר לכם: <a href="../the-way-up/index.html#heat">הדרך למעלה</a>.</span></div>
+<div class="next"><b>הצד השני</b><span>מה הפושעים עושים, ומה החום שלהם אומר לכם: <a href="../the-way-up/index.html#c9">הדרך למעלה</a>.</span></div>
 </section>
 <p class="endline">נתראה בעיר.<small>REVOLUTION IL</small></p>
 </main>
 <footer class="site"><div class="in">
 <a class="dc" href="https://discord.gg/rvrpil" rel="noopener">discord.gg/rvrpil</a>
 <nav aria-label="כל המדריכים"><a href="../index.html">בית</a><a href="../first-night/index.html">הלילה הראשון</a><a href="../jobs/index.html">עבודות</a><a href="../the-way-up/index.html">הדרך למעלה</a><a href="../police/index.html">משטרה</a><a href="../weapons/index.html">ספר הנשקים</a><a href="../news/index.html">מה חדש</a></nav>
-<p>Revolution IL הוא שרת רולפליי ישראלי ב-GTA V דרך FiveM. האתר לא קשור ל-Rockstar Games. מה שמסומן "בעדכון הקרוב" עוד לא בשרת.</p>
+<p>Revolution IL הוא שרת רולפליי ישראלי ב-GTA V דרך FiveM. האתר לא קשור ל-Rockstar Games.</p>
 </div></footer>
 <script src="../assets/site.js" defer></script>
 </body>
